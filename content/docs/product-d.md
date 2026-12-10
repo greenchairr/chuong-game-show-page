@@ -14,7 +14,7 @@ image: "/images/product-d-thumb.jpg"
 
 ## 1. Giới thiệu sản phẩm
 
-**Chuông Gameshow Giành Quyền Trả Lời Không Dây V3** là phiên bản cao cấp nhất, được thiết kế để tạo hiệu ứng **kịch tính và ấn tượng** nhất cho các chương trình gameshow. Sản phẩm tích hợp **đèn cảnh báo xoay** và **chuông vật lý** trên bộ điều khiển trung tâm, mang đến trải nghiệm sống động và chuyên nghiệp.
+**Chuông Gameshow Giành Quyền Trả Lời Không Dây V3 Lite** là phiên bản cao cấp, được thiết kế để tạo hiệu ứng **kịch tính và ấn tượng** nhất cho các chương trình gameshow. Sản phẩm tích hợp **đèn cảnh báo xoay**, mang đến trải nghiệm sống động và chuyên nghiệp.
 
 **Ai nên dùng?**
 - Chương trình gameshow truyền hình
@@ -51,22 +51,21 @@ image: "/images/product-d-thumb.jpg"
 ### Bước 2: Lắp đặt đèn cảnh báo xoay
 
 1. **Kết nối đèn cảnh báo xoay** với các nút qua jack kết nối.
-2. **Kết nối chuông** với bộ điều khiển trung tâm **(nút màu trắng)**.
-3. **Đặt đèn cảnh báo** ở vị trí cao, dễ nhìn thấy cho toàn bộ khán giả và người chơi.
-4. **Đảm bảo đèn cảnh báo** được cố định chắc chắn để tránh rơi đổ trong quá trình sử dụng.
+2. **Đặt đèn cảnh báo** ở vị trí cao, dễ nhìn thấy cho toàn bộ khán giả và người chơi.
+3. **Đảm bảo đèn cảnh báo** được cố định chắc chắn để tránh rơi đổ trong quá trình sử dụng.
 
 ### Bước 3: Bật nguồn và kết nối
 
-1. **Bật nguồn các nút:** Nhấn giữ nút trên mỗi thiết bị trong 2 giây.
+1. **Chọn ra 1 nút tổng ngẫu nhiên:** Nhấn giữ nút trên thiết bị trong 5 giây, đèn xoay sẽ sáng để báo hiệu đã thiết lập xong.
+1. **Bật nguồn các nút:** Nhấn giữ nút trên mỗi thiết bị còn lại trong 2 giây.
 2. **Chờ kết nối:** Các nút sẽ nhấp nháy đèn trong khi chờ kết nối với bộ điều khiển.
 3. **Kết nối thành công:** Khi đã kết nối, đèn trên các nút sẽ ngưng nhấp nháy và sáng ổn định.
 
-### Bước 4: Tính năng đặc biệt – Đèn cảnh báo xoay và Chuông vật lý
+### Bước 4: Tính năng đặc biệt – Đèn cảnh báo xoay
 
-✨ **Điểm nổi bật của V3:** Khi một đội nhấn nút thành công, hai hiệu ứng mạnh mẽ xảy ra đồng thời:
+✨ **Điểm nổi bật của V3 Lite:** Khi một đội nhấn nút thành công, hiệu ứng mạnh mẽ xảy ra:
 
-1. **🔔 Chuông vật lý trên bộ điều khiển sẽ reo lên**, tạo hiệu ứng âm thanh chân thực và ấn tượng.
-2. **🚨 Đèn cảnh báo xoay sẽ bật sáng và xoay tròn**, tạo hiệu ứng ánh sáng bắt mắt, thu hút sự chú ý của toàn bộ khán giả.
+1. **🚨 Đèn cảnh báo xoay sẽ bật sáng và xoay tròn**, tạo hiệu ứng ánh sáng bắt mắt, thu hút sự chú ý của toàn bộ khán giả.
 
 **Lợi ích:**
 - **Phản hồi đa giác quan:** Người chơi và khán giả nhận được phản hồi cả về Âm thanh và Hình ảnh.
@@ -75,26 +74,16 @@ image: "/images/product-d-thumb.jpg"
 
 ### Bước 5: Bắt đầu trò chơi
 
-1. **Bắt đầu vòng chơi:** Nhấn **1 lần** nút màu **Trắng** trên bộ điều khiển trung tâm.
+1. **Bắt đầu vòng chơi:** Nhấn **1 lần** nút đang nhấp nháy.
 2. **Đội giành quyền trả lời:** Khi một đội nhấn nút của mình:
    - Đèn trên nút của đội đó sẽ sáng.
-   - **🔔 Chuông vật lý reo lên** (hiệu ứng âm thanh).
-   - **🚨 Đèn cảnh báo xoay bật sáng và xoay tròn** (hiệu ứng ánh sáng).
+   - **🚨 Đèn cảnh báo xoay bật sáng và xoay tròn**.
    - Các đội khác sẽ bị khóa, không thể nhấn nút.
-3. **Bắt đầu vòng mới:** Nhấn nút **Trắng** để bắt đầu lại vòng chơi mới (nếu để chế độ reset lượt chơi tự động thì không cần bấm).
-   
-### Bước 6: Nút tổng có 2 chế độ reset lượt chơi (thủ công/ tự động) :** Nhấn giữ nút tổng trong 5 giây đến khi chóp nhanh thì nhả tay để bật tắt chế độ reset lượt chơi (thủ công/ tự động).
+3. **Bắt đầu vòng mới:** Lượt chơi được tự động reset sau **5 giây**.
 
+### Bước 6: Kết thúc trò chơi
 
-**Lựa chọn chế độ reset lượt chơi:** Khi đang trạng thái tắt, nhấn giữ nút tổng trong 5 giây đến khi chóp nhanh thì thả tay để bật/ tắt chế độ reset lượt chơi (thủ công/ tự động).
-
-- **Tự động reset:** Nếu để chế độ reset lượt chơi tự động thì không cần bấm nút **màu trắng**.
-- **Nhấn để reset:** Các đội sẽ đợi lệnh từ nút **màu trắng** khi nào bấm mới tiếp tục chơi.
-
-### Bước 7: Kết thúc trò chơi
-
-- Nhấn **giữ** nút màu **Trắng** trên bộ điều khiển trung tâm để tắt toàn bộ các nút.
-- Hoặc nhấn giữ nút trên mỗi thiết bị trong **4 giây** để tắt từng nút riêng lẻ.
+- Nhấn giữ nút trên thiết bị trong **5 giây** để tắt.
 
 > **⚠️ Lưu ý quan trọng:** Thiết bị sẽ tự động tắt sau 30 phút không có bất kì hoạt động nào.
 
