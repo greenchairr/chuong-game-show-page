@@ -8,7 +8,7 @@ image: "/images/product-c-thumb.jpg"
 
 ## Video hướng dẫn
 
-{{< youtube "YOUR_YOUTUBE_VIDEO_ID_HERE" >}}
+{{< youtube "OqypwhNhKhw" >}}
 
 ---
 
